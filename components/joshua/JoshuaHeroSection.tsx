@@ -13,7 +13,7 @@ export default function JoshuaHeroSection() {
                 alt={joshua.name}
                 className="about-profile-img profile-img"
                 width={280}
-                height={280}
+                height={350}
                 priority
               />
               <div className="image-decoration" />

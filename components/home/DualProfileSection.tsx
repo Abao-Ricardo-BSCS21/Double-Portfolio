@@ -29,7 +29,7 @@ export default function DualProfileSection() {
                   alt={site.fullName}
                   className="profile-img"
                   width={280}
-                  height={280}
+                  height={350}
                   priority
                 />
                 <div className="image-decoration" />
@@ -57,7 +57,7 @@ export default function DualProfileSection() {
                   alt={joshua.name}
                   className="profile-img"
                   width={280}
-                  height={280}
+                  height={350}
                   priority
                 />
                 <div className="image-decoration" />

@@ -7,7 +7,7 @@ export const site = {
   phone: "+63 991 223 5118",
   phoneHref: "tel:+639912235118",
   location: "Brgy. Cagay, Roxas City, Capiz, Philippines",
-  profileImage: "/profile.jpg",
+  profileImage: "/profile.png",
   universityImage: "/filamer.jpg",
   copyright: "© 2024 Ricardo B. Abao Jr. All rights reserved.",
   social: {

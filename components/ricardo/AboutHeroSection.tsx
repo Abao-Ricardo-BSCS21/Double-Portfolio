@@ -12,7 +12,7 @@ export default function AboutHeroSection() {
               alt={site.name}
               className="about-profile-img"
               width={280}
-              height={280}
+              height={350}
               priority
             />
           </div>

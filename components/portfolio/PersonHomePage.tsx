@@ -19,7 +19,7 @@ export default function PersonHomePage({ profile }: PersonHomePageProps) {
                 alt={profile.fullName}
                 className="profile-img"
                 width={320}
-                height={320}
+                height={400}
                 priority
               />
               <div className="image-decoration" />
